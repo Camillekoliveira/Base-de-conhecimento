@@ -1,0 +1,128 @@
+@import url('https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400..700;1,400..700&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Mulish:ital,wght@0,200..1000;1,200..1000&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+/* Estilos gerais para o corpo da página */
+body {
+    font-family: "Inter", sans-serif;
+    margin: 0;
+    background-color: #FDF0F5; /* Fundo rosa bem claro e suave */
+    color: #064014; /* Verde escuro para o texto principal */
+}
+
+/* Estilização do cabeçalho */
+header {
+    background-color: #064014; /* Fundo verde escuro para o cabeçalho */
+    padding: 20px 40px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px; /* Adiciona um espaço entre o título e a busca */
+}
+
+header h1 {
+    margin: 0;
+    color: #fff; /* Texto branco para contraste com o fundo escuro */
+}
+
+/* Estilização do campo de busca */
+#search-input {
+    width: 50%;
+    max-width: 400px;
+    padding: 10px 15px;
+    border-radius: 20px;
+    border: 1px solid #05A65B; /* Borda verde claro para visibilidade */
+    font-size: 16px;
+}
+
+#search-input:focus {
+    outline: none;
+    border-color: #05A65B; /* Destaque em verde claro ao focar */
+    box-shadow: 0 0 5px rgba(5, 166, 91, 0.5);
+}
+
+/* Container principal dos cards */
+main {
+    padding: 20px;
+}
+
+.card-container {
+    display: grid;
+    /* Cria colunas responsivas: elas se ajustam entre 320px e 1fr (fração do espaço) */
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 25px; /* Espaçamento entre os cards */
+    justify-content: center;
+    max-width: 1200px;
+    margin: 20px auto;
+}
+
+/* Estilização individual de cada card */
+.card {
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Efeito de "flutuar" ao passar o mouse */
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+}
+
+.card h2 {
+    margin-top: 0;
+    color: #F28DA8; /* Título do card em rosa para maior destaque */
+    font-size: 1.4em;
+}
+
+.card p {
+    flex-grow: 1; /* Faz com que o parágrafo cresça e empurre o link para baixo */
+    line-height: 1.6;
+}
+
+.card a {
+    text-decoration: none;
+    color: #05A65B; /* Link do card em verde claro */
+    font-weight: bold;
+    margin-top: 15px; /* Garante um espaço acima do link */
+    align-self: flex-start; /* Alinha o link à esquerda */
+    padding: 8px 12px;
+    border-radius: 5px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.card a:hover {
+    background-color: #F28DA8; /* Fundo rosa no hover */
+    color: #064014; /* Texto em verde escuro para contraste */
+}
+
+/* Estilização do rodapé */
+.footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #064014; /* Rodapé com fundo verde escuro */
+    color: white;
+}
+
+.footer-links {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.footer-links a {
+    color: white;
+    text-decoration: none;
+}
+
+.footer-links a:hover {
+    text-decoration: underline;
+}

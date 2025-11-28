@@ -1,0 +1,58 @@
+[
+{
+    "nome": "Clube Atlético Mineiro",
+    "ano": "25 de março de 1908",
+    "descricao": "Estudantes reunidos no coreto do Parque Municipal, em Belo Horizonte, criam um dos maiores clubes do futebol mundial.",
+    "link": "https://atletico.com.br/identidade/historia/"
+},
+
+{
+    "nome": "Club de Regatas Vasco da Gama",
+    "ano": "21 de agosto de 1898",
+    "descricao": "Surgia, então, uma instituição luso-brasileira constituída por homens simples, a sua maioria portugueses e brasileiros do comércio do Rio de Janeiro, mas com o brio e a bravura necessários para levar a recém-criada agremiação à tão almejada grandeza esportiva.",
+    "link": "https://vasco.com.br/conteudo/1924-a-resposta-historica/"
+},
+
+{
+    "nome": "Mirassol Futebol Clube",
+    "ano": "28 de setembro de 1910",
+    "descricao": "Fundado para representar a cidade em amistosos e torneios regionais. Mas só estreou no profissionalismo em 1951, quando o clube participou pela primeira vez do Campeonato Paulista da Segunda Divisão (equivalente a atual Série A2).",
+    "link": "https://www.mirassolfc.com.br/sobre-o-time/historia/"
+},
+
+{
+    "nome": "Clube de Regatas do Flamengo",
+    "ano": "17 de novembro de 1895",
+    "descricao": "Fundado para disputas de remo, tornou-se um dos clubes mais populares do Brasil, especialmente pelo futebol. Suas cores iniciais, azul e ouro, foram alteradas para o vermelho e preto em 1898.",
+    "link": "https://www.flamengo.com.br/historia"
+},
+
+{
+    "nome": "Sport Club Corinthians Paulista",
+    "ano": "1 de setembro de 1910",
+    "descricao": "Fundado por um grupo de operários no bairro Bom Retiro, em São Paulo, inspirado por um time inglês que excursionava pelo Brasil, o Corinthian FC.",
+    "link": "https://www.corinthians.com.br/clube/historia"
+},
+
+{
+    "nome": "Sociedade Esportiva Palmeiras",
+    "ano": "26 de agosto de 1914",
+    "descricao": "Fundado por imigrantes italianos como Palestra Italia, o clube foi obrigado a mudar de nome para Palmeiras em 1942, durante a Segunda Guerra Mundial.",
+    "link": "https://www.palmeiras.com.br/historia/"
+},
+
+{
+    "nome": "São Paulo Futebol Clube",
+    "ano": "25 de janeiro de 1930",
+    "descricao": "Nasceu da união da Associação Atlética das Palmeiras com dissidentes do Club Athletico Paulistano. Após uma breve interrupção, retomou suas atividades em 1935, ganhando a alcunha de 'Clube da Fé'",
+    "link": "https://www.saopaulofc.net/spfc"
+},
+
+{
+    "nome": "Grêmio Foot-Ball Porto Alegrense",
+    "ano": "15 de setembro de 1903",
+    "descricao": "Fundado por imigrantes alemães e ingleses em Porto Alegre, o clube tem uma história rica em conquistas nacionais e internacionais.",
+    "link": "https://gremio.net/o-clube/historia/"
+}
+
+]
